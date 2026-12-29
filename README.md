@@ -12,7 +12,6 @@ Deep learning experiments for traffic sign classification and detection using a 
 ## Repository Contents
 
 - **Notebook:** Training and evaluation code exported from Google Colab (`.ipynb`).
-- **Results (`results/`):** Selected training curves, confusion matrices, and sample predictions copied from Google Drive `runs/`.
 - **Project Report:** Full methodology, preprocessing details, hyperparameter notes, and complete evaluation are available in the project report file in this repository.
 
 ## Notes
